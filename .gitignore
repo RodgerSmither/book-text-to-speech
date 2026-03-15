@@ -1,0 +1,15 @@
+*.onnx.json
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.onnx
+*.epub
+audio_chunks/
+chunks/
+extracted/
+normalized_chunks/
+__pycache__/
+*.pyc
+.DS_Store
